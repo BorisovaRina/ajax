@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вариант 2 — Поиск рецептов</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 640px;
+        margin: 24px auto;
+        padding: 0 16px;
+      }
+      input {
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+        box-sizing: border-box;
+      }
+      .status {
+        margin: 12px 0;
+        color: #555;
+      }
+      .error {
+        color: #c0392b;
+      }
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        padding: 12px;
+        margin-bottom: 10px;
+      }
+      button {
+        margin-left: 8px;
+        padding: 4px 10px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <input
+      id="searchInput"
+      type="search"
+      placeholder="Введите название рецепта (например, pizza)..."
+    />
+    <div id="status" class="status">Введите запрос для поиска</div>
+    <div id="results"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
